@@ -1,0 +1,10 @@
+{
+  "name": "sunat-amanah-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contoh website landing page untuk praktik/perawat mahir sunat — siap deploy ke Vercel.",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "start": "npx --yes serve ."
+  }
+}
